@@ -9,7 +9,9 @@ TODO:
 - [ ] Logout, Registration
 - [x] Rounds, create session, Board round
 - [x] Question UI with media types
-- [ ] Question, answer, back to board
+- [x] Question, answer, back to board
+- [ ] Input answer
+- [ ] Sync between users, witch question/answer is open
 - [ ] Update user score, show current user score
 - [ ] Winners board, total score
 - [ ] Create game
