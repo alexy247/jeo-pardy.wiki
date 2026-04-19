@@ -11,7 +11,7 @@ TODO:
 - [x] Question UI with media types
 - [x] Question, answer, back to board
 - [ ] Input answer
-- [ ] Sync between users, witch question/answer is open
+- [x] Sync between users, witch question/answer is open
 - [ ] Update user score, show current user score
 - [ ] Winners board, total score
 - [ ] Create game
