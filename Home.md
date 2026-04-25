@@ -10,9 +10,10 @@ TODO:
 - [x] Rounds, create session, Board round
 - [x] Question UI with media types
 - [x] Question, answer, back to board
-- [ ] Input answer
+- [x] Input answer
 - [x] Sync between users, witch question/answer is open
-- [ ] Update user score, show current user score
+- [x] Update user score, show current user score
 - [ ] Winners board, total score
+- [x] debug logs
 - [ ] Create game
 - [ ] 
