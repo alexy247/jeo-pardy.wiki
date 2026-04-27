@@ -13,7 +13,7 @@ TODO:
 - [x] Input answer
 - [x] Sync between users, witch question/answer is open
 - [x] Update user score, show current user score
-- [ ] Winners board, total score
+- [x] Winners board, total score
 - [x] debug logs
 - [ ] Create game
-- [ ] 
+- [ ] Join the game with code
