@@ -15,5 +15,5 @@ TODO:
 - [x] Update user score, show current user score
 - [x] Winners board, total score
 - [x] debug logs
-- [x] Create game
-- [ ] Join the game with code
+- [ ] Create game
+- [x] Join the game with code
